@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>log in</title>
+</head>
+
+<body>
+    <div class="login">
+        <h2>INICIO DE SESIÓN</h2>
+        <input type="text" id="usuario" placeholder="Usuario">
+        <input type="password" placeholder="Contraseña" id="password">
+        <button onclick="login()">ENTRAR</button>
+        <P class="error" id="error"></P>
+    </div>
+    <div>
+        <p>¿Cual es la diferencia entre FUNCTION Y ARROW?</p>
+        <br>
+        <p>Las arrow functions y las functions tradicionales en JavaScript se diferencian principalmente en su forma de
+            escribirse y en cómo manejan ciertas características. Las arrow functions usan una sintaxis más corta y
+            moderna, lo que las hace útiles para funciones simples o rápidas. En cambio, las functions tradicionales
+            usan la palabra clave function y suelen ser más claras en estructuras largas.
+
+            Otra diferencia importante es el uso de this. Las functions tradicionales tienen su propio valor de this
+            según cómo se llamen, mientras que las arrow functions heredan el this del lugar donde fueron creadas.
+
+            Además, las functions tradicionales pueden usarse como constructores con new, pero las arrow functions no.
+            También las tradicionales tienen el objeto arguments, mientras que las arrow no.</p>
+    </div>
+    
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>
